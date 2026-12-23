@@ -15,7 +15,7 @@ Soy desarrollador de software en NTT DATA, en Perú. Trabajo sobre todo con **Ja
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-oscuro.svg">
-  <img src="assets/stack-claro.svg" width="100%" alt="Java, Spring Boot, PostgreSQL, MongoDB, Docker, Git, TypeScript, React, Next.js y Astro">
+  <img src="assets/stack-claro.svg" width="100%" alt="Backend: Java y Spring Boot. Datos: PostgreSQL y MongoDB. Frontend: TypeScript, React, Next.js y Astro. Herramientas: Git y Docker.">
 </picture>
 
 ## Contacto
