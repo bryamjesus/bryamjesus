@@ -1,0 +1,33 @@
+# Revisa el README una vez al día. Solo hace un commit si algo cambió.
+name: Actualizar README
+
+on:
+  schedule:
+    - cron: "17 11 * * *" # 6:17 a. m. en Perú
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/**"]
+
+permissions:
+  contents: write
+
+concurrency: actualizar-readme
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Leer los datos y actualizar el README
+        run: python3 .github/scripts/actualizar_readme.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Guardar solo si cambió
+        run: |
+          git diff --quiet README.md && { echo "Nada nuevo"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: actualiza los datos del perfil" README.md
+          git push
