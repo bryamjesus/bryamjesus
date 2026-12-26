@@ -11,8 +11,6 @@ import urllib.request
 from pathlib import Path
 
 USUARIO = "bryam-talledo"
-# Repositorios que nunca salen en «Últimamente trabajo en».
-EXCLUIR = {USUARIO}
 README = Path("README.md")
 
 
@@ -33,13 +31,6 @@ def contar_herramientas(carpetas):
     return str(total)
 
 
-def proyecto_reciente(repos):
-    """El repositorio público propio con el cambio más reciente."""
-    propios = [r for r in repos if not (r["fork"] or r["archived"] or r["private"] or r["name"] in EXCLUIR)]
-    ultimo = max(propios, key=lambda r: r["pushed_at"])
-    return f"[{ultimo['name']}]({ultimo['html_url']})"
-
-
 def reemplazar(texto, nombre, valor):
     patron = re.compile(rf"(<!-- {nombre} -->).*?(<!-- /{nombre} -->)", re.S)
     nuevo, veces = patron.subn(lambda m: m[1] + valor + m[2], texto)
@@ -51,5 +42,4 @@ def reemplazar(texto, nombre, valor):
 if __name__ == "__main__":
     texto = README.read_text(encoding="utf-8")
     texto = reemplazar(texto, "herramientas", contar_herramientas(pedir(f"repos/{USUARIO}/makits/contents/src/tools")))
-    texto = reemplazar(texto, "proyecto", proyecto_reciente(pedir(f"users/{USUARIO}/repos?type=owner&sort=pushed&per_page=20")))
     README.write_text(texto, encoding="utf-8")
