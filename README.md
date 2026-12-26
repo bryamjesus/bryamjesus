@@ -6,8 +6,6 @@ Desarrollador de software en NTT DATA, Perú.
 
 - ⚙️ Escribo `.java`, `.sql`, `.yml`, `.ts`, `.tsx`, `.astro`
 - 🧰 Trabajo con **Spring Boot**, **PostgreSQL**, **Docker**, **React** y **Next.js**
-- 🚀 Proyectos: **[Makits](https://makits.netlify.app)**, <!-- herramientas -->21<!-- /herramientas --> herramientas para PDF, imágenes y texto que no suben tus archivos a ningún servidor; y **Shortly**, un acortador de enlaces que cuenta las visitas ([API](https://github.com/bryam-talledo/shortly-springboot) y [web](https://github.com/bryam-talledo/shortly-next))
-- 🎓 Estudio Ingeniería de Sistemas en la UPC
-- 🌎 Estoy mejorando mi inglés
-- 🏅 Certificaciones: **GitHub Copilot** (GH-300)
+- 🚀 Creé [Makits](https://makits.netlify.app), <!-- herramientas -->21<!-- /herramientas --> herramientas que funcionan en tu navegador, y [Shortly](https://github.com/bryam-talledo/shortly-springboot), un acortador de enlaces
+- 🎓 Estudio Ingeniería de Sistemas en la UPC, mejoro mi inglés y estoy certificado en **GitHub Copilot**
 - 💬 Escríbeme a [bryam.talledo@outlook.com](mailto:bryam.talledo@outlook.com) o por [LinkedIn](https://www.linkedin.com/in/bryamjesus/)
